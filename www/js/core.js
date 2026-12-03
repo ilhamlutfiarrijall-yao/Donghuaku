@@ -202,7 +202,7 @@ const native = {
 /* ---- Reusable renderers ---- */
 const posterImg = (d, cls = '') => {
   const u = abs(d.poster || d.posterUrl);
-  return u ? `<img ${cls ? `class="${cls}"` : ''} src="${esc(u)}" alt="" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'ph',textContent:'动'}))">`
+  return u ? `<img ${cls ? `class="${cls}"` : ''} src="${esc(u)}" referrerpolicy="no-referrer" alt="" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'ph',textContent:'动'}))">`
     : `<div class="ph">动</div>`;
 };
 const sheet = (html, onMount) => {

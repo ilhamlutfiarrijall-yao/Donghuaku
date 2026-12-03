@@ -35,7 +35,7 @@ V.watch = async (root, p) => {
   const setPlayIcon = () => { $('#pt').innerHTML = ic(v.paused ? 'play' : 'pause'); };
   const load = (resumeAt = 0) => {
     pl.classList.remove('error'); pl.classList.add('loading');
-    v.src = srcOf(); v.playbackRate = speed;
+    v.setAttribute('referrerpolicy','no-referrer'); v.src = srcOf(); v.playbackRate = speed;
     const go = () => { if (resumeAt > 3) v.currentTime = resumeAt; v.play().catch(() => {}); };
     v.addEventListener('loadedmetadata', go, { once: true });
   };
