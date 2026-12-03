@@ -1,0 +1,11 @@
+{
+  "appId": "id.liyamu.donghuaku",
+  "appName": "DonghuaKu",
+  "webDir": "www",
+  "backgroundColor": "#0e0e10",
+  "server": { "androidScheme": "https", "cleartext": true },
+  "android": { "allowMixedContent": true },
+  "plugins": {
+    "StatusBar": { "style": "DARK", "backgroundColor": "#0e0e10" }
+  }
+}
