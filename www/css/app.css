@@ -252,3 +252,57 @@ svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-l
 .epchips a.on{background:var(--acc);border-color:var(--acc);color:#fff}
 .epchips a i{position:absolute;left:0;bottom:0;height:3px;background:var(--acc)}
 .epchips a.on i{background:#fff}
+
+/* ===== Donghive-style v2 ===== */
+#splash{position:fixed;inset:0;z-index:200;background:#0e0e10;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;transition:opacity .35s}
+#splash.gone{opacity:0;pointer-events:none}
+#splash img{border-radius:22px}
+#splash b{font-size:26px;font-weight:800;letter-spacing:-.02em}
+#splash .sl{position:absolute;bottom:calc(64px + var(--sab));display:flex;align-items:center;gap:10px;color:var(--mu);font-size:12.5px}
+#splash small{position:absolute;bottom:calc(32px + var(--sab));color:#5a5a64;font-size:11px}
+.spin.sm{width:16px;height:16px;border-width:2px}
+.top h1{font-size:26px}
+.sec h2{font-size:18px;font-weight:800}
+.nav button.on{background:rgba(255,75,31,.16);box-shadow:inset 0 0 0 1.5px rgba(255,75,31,.55)}
+.btn:disabled{background:#2a2a30;color:#8d8d97}
+/* kartu episode terbaru */
+.grid.lg{gap:18px 12px}
+.lc .poster{border-radius:16px;border:1px solid #2a2a30}
+.rt,.bx.star svg{--g:var(--gold)}
+.rt{position:absolute;right:8px;top:8px;display:flex;align-items:center;gap:3px;font-size:11px;font-weight:700;background:rgba(0,0,0,.6);padding:2px 7px;border-radius:8px}
+.rt svg,.bx.star svg{width:11px;height:11px;fill:var(--gold);stroke:none}
+.lc .su{position:absolute;left:8px;bottom:34px;background:linear-gradient(135deg,var(--acc),#d6360d);font-size:10.5px;font-weight:800;padding:3px 9px;border-radius:8px}
+.lc .epb{position:absolute;left:10px;bottom:10px;font-size:13px;font-weight:800;text-shadow:0 1px 6px #000}
+.lc .s2{margin-top:7px;font-size:11px;color:var(--mu)}
+.lc .t{margin-top:1px}
+/* lanjutkan nonton: judul di atas gambar */
+.cont{position:relative;border-color:rgba(255,75,31,.35)}
+.cont .th{height:130px}
+.cont .b{position:absolute;left:0;right:0;bottom:3px;padding:22px 10px 8px;background:linear-gradient(transparent,rgba(0,0,0,.88))}
+.cont .b small{display:block;order:-1;font-size:11px;color:#d6d6dc}
+/* jadwal */
+.tl .hr{font-size:11px;font-weight:800;color:#ff8a66;margin:0 0 6px -14px}
+.ev{border-color:rgba(255,75,31,.45)}
+.ev .mb{display:flex;gap:8px;flex-wrap:wrap}
+.bx{display:inline-flex;align-items:center;gap:5px;font-size:11.5px;font-weight:700;padding:4px 9px;border-radius:9px;border:1px solid var(--ln);background:var(--sf2)}
+.bx svg{width:13px;height:13px}
+.bx.tim{border-color:rgba(255,75,31,.5);color:#ff8a66}
+/* detail */
+.dbody .chip{border-radius:10px;border-color:rgba(255,75,31,.55);background:rgba(255,75,31,.05);color:#ffd0c2}
+.dbody .btn{height:46px;border-radius:23px}
+.dbody .btn.ghost{background:#1b1b1f;border:1px solid var(--ln);color:#fff}
+.epi{background:var(--sf);border:1px solid var(--ln);border-radius:14px;padding:14px;margin-bottom:8px}
+.epi .vw{display:inline-flex;align-items:center;gap:5px;font-size:11px;color:var(--mu);background:var(--sf2);border:1px solid var(--ln);padding:2px 8px;border-radius:10px}
+.epi .vw svg{width:12px;height:12px}
+.epchips a{border-color:rgba(255,75,31,.45)}
+/* login + edit profil */
+.notice{display:flex;gap:10px;align-items:center;padding:12px 14px;margin-bottom:14px;border-radius:14px;background:rgba(255,75,31,.1);border:1px solid rgba(255,75,31,.45);color:#ffd0c2;font-size:13px}
+.ep-av{display:flex;flex-direction:column;align-items:center;gap:10px;padding:8px 0 14px}
+.ep-av .avatar{width:96px;height:96px;font-size:42px}
+.grp{padding:14px 16px 8px;color:var(--acc);font-weight:700;font-size:13px}
+.menu.flat .rw{display:flex;align-items:center;gap:12px;padding:16px;border-bottom:1px solid #222228}
+.menu.flat .rw:last-child{border:0}
+.rw span{flex:none;color:#e8e8ec}
+.rw em{margin-left:auto;font-style:normal;color:var(--mu)}
+.rw input{flex:1;min-width:0;text-align:right;background:none;border:0;outline:0;color:var(--mu);font:inherit}
+.rw input:focus{color:#fff}

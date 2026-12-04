@@ -1,7 +1,7 @@
 /* DonghuaKu App - router, navigasi bawah, boot */
 const TABS = [['home', 'home', '#/home'], ['jadwal', 'cal', '#/jadwal'], ['jelajah', 'compass', '#/jelajah'], ['pustaka', 'lib', '#/pustaka'], ['profil', 'me', '#/profil']];
 const MAIN = new Set(['home', 'jadwal', 'jelajah', 'pustaka', 'profil']);
-const ROUTES = { home: V.home, jadwal: V.jadwal, jelajah: V.jelajah, pustaka: V.pustaka, profil: V.profil, genre: V.genre, masuk: V.masuk, daftar: V.daftar, cari: V.cari, riwayat: V.riwayat, d: V.detail, w: V.watch };
+const ROUTES = { home: V.home, jadwal: V.jadwal, jelajah: V.jelajah, pustaka: V.pustaka, profil: V.profil, genre: V.genre, masuk: V.masuk, daftar: V.daftar, editprofil: V.editprofil, cari: V.cari, riwayat: V.riwayat, d: V.detail, w: V.watch };
 const scrollPos = {}; let curKey = '', navToken = 0;
 
 function renderNav() {
@@ -15,6 +15,8 @@ async function route() {
   if (view._cleanup) { view._cleanup(); view._cleanup = null; }
   scrollPos[curKey] = view.scrollTop;
   const parts = (location.hash.slice(2) || 'home').split('/'), name = parts[0], params = parts.slice(1);
+  if (name === 'w' && !auth.on) { store.set('next', location.hash); toast('Masuk dulu untuk menonton'); location.replace('#/masuk'); return; }
+  if (!['masuk', 'daftar', 'w'].includes(name)) store.del('next');
   const fn = ROUTES[name] || V.home;
   curKey = location.hash || '#/home';
   $('#nav').classList.toggle('off', !MAIN.has(name));
@@ -47,4 +49,4 @@ window.addEventListener('hashchange', route);
 native.initBar();
 sync.start();
 if (!location.hash) location.hash = '#/home';
-route();
+route().finally(() => setTimeout(() => $('#splash')?.classList.add('gone'), 700));
